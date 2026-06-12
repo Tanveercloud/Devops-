@@ -1,4 +1,4 @@
-# 🚀 90DaysOfDevOps
+# 🚀 90DaysOfDevOps #
 ### Learn • Build • Practice • Become Job-Ready
 
 Welcome to **90DaysOfDevOps**, a structured and hands-on DevOps challenge by **TrainWithShubham**.
@@ -8,6 +8,7 @@ This repository is designed to help you **build real DevOps skills step by step 
 This is not a theory-heavy course.  
 This is a **discipline + execution challenge**.
 
+Wish you all the best to all DevOps Learners
 ---
 
 ## 🎯 What is #90DaysOfDevOps?
